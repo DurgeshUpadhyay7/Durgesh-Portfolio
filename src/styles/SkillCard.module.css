@@ -1,0 +1,30 @@
+/* styles/components/SkillCard.module.css */
+.card {
+  background: #1e293b;
+  color: white;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+.logoWrapper {
+  margin-bottom: 0.5rem;
+}
+
+h4 {
+  margin-bottom: 0.3rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.level {
+  font-size: 0.8rem;
+  color: #00dfc4;
+}
